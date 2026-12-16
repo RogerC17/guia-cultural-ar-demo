@@ -1,0 +1,23 @@
+{
+  "id": "cajica-inmaculada-concepcion",
+  "nombre": "Parroquia Inmaculada Concepción",
+  "municipio": "Cajicá, Cundinamarca",
+  "descripcion": "Templo en el Parque Central Enrique Cavalier (Carrera 4 N.º 2-50). Estilo neorrománico ecléctico. Narrada por Paula Goyeneche.",
+  "direccion": "Carrera 4 N.º 2-50, Parque Central Enrique Cavalier, Cajicá",
+  "avatarUrl": "/avatars/avatar.glb",
+  "audioUrl": "/audio/narracion_cajica-inmaculada-concepcion.mp3",
+  "targetUrl": "/targets/cajica-inmaculada-concepcion-target.jpg",
+  "mindUrl": "/targets/cajica-inmaculada-concepcion.mind",
+  "transcript": "Hola, soy Paula. Me alegra acompañarte hoy frente a la Parroquia Inmaculada Concepción, aquí en el Parque Central Enrique Cavalier de Cajicá, Cundinamarca, en la Carrera 4 N.º 2-50.\n\nEsta iglesia estuvo dedicada a San Roque hasta 1919. Desde entonces se consagró a la Inmaculada Concepción, y con ese nombre la conocemos hoy.\n\nLa primera piedra se bendijo el 6 de enero de 1923. Los arquitectos Juan de la Cruz Guerra y Julio Atehortúa guiaron la obra. El templo se terminó e inauguró el 8 de diciembre de 1946, después de más de dos décadas de trabajo.\n\nSu estilo es neorrománico ecléctico. En la fachada verán tres puertas de arco de medio punto y un gran óculo que corona el conjunto. La torre se remata con una cúpula catenaria y su linterna, un detalle que vale la pena mirar con calma.\n\nGracias por acompañarme en este recorrido. Cuando quieras, puedes pausar o repetir esta narración. Ha sido un gusto compartir contigo un pedacito del patrimonio de Cajicá.",
+  "subtitlesUrl": "/audio/narracion_cajica-inmaculada-concepcion.vtt",
+  "lang": "es",
+  "narradora": "Paula Goyeneche",
+  "fuentesHistoricas": [
+    "https://patrimoniodocumental.uniandes.edu.co/digital/collection/campanadas/id/57/",
+    "https://www.turismocajica.gov.co/iglesia-inmaculada-concepcion/",
+    "https://es.wikipedia.org/wiki/Cajicá"
+  ],
+  "esPlaceholder": true,
+  "avisoImagenObjetivo": "La imagen objetivo AR es provisional (Turismo Cajicá, derechos reservados). Debe reemplazarse por foto propia antes de publicar. Ver public/targets/CREDITOS_IMAGEN.md",
+  "mouthCuesUrl": null
+}
