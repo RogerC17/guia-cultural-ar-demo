@@ -18,6 +18,7 @@
     "https://es.wikipedia.org/wiki/Cajicá"
   ],
   "esPlaceholder": true,
+  "creditosVoz": "Voz sintética provisional: es-CO-SalomeNeural (Microsoft Edge TTS, voz neuronal femenina colombiana). No es la voz real de Paula Goyeneche.",
   "avisoImagenObjetivo": "La imagen objetivo AR es provisional (Turismo Cajicá, derechos reservados). Debe reemplazarse por foto propia antes de publicar. Ver public/targets/CREDITOS_IMAGEN.md",
   "mouthCuesUrl": null
 }

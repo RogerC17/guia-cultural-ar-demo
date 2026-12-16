@@ -1,7 +1,7 @@
 # Guion de narración — Parroquia Inmaculada Concepción de Cajicá
 # Narradora: Paula Goyeneche
 # Duración objetivo: 60–75 segundos
-# Uso: audio provisional (espeak-ng) y, más adelante, VoiceStudio con voz clonada
+# Uso: audio provisional con voz sintética neuronal es-CO-SalomeNeural (Microsoft Edge TTS) y, más adelante, VoiceStudio con voz clonada
 # Estado: PLACEHOLDER — no es la voz final autorizada
 
 Hola, soy Paula. Me alegra acompañarte hoy frente a la Parroquia Inmaculada Concepción, aquí en el Parque Central Enrique Cavalier de Cajicá, Cundinamarca, en la Carrera cuatro número dos guion cincuenta.
